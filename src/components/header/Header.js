@@ -41,17 +41,18 @@ const Header = (props) => {
                                     <button className="menu-close"><i className="ti-close"></i></button>
                                     <ul className="nav navbar-nav mb-2 mb-lg-0">
                                         <li className="menu-item-has-children">
-                                            <Link onClick={ClickHandler} to="/home">Главная</Link>
+                                            <Link onClick={ClickHandler} to="/home">Home</Link>
                                         </li>
-                                        <li><Link onClick={ClickHandler} to="/about">О нас</Link></li>
+                                        <li><Link onClick={ClickHandler} to="/about">About Us</Link></li>
                                         <li className="menu-item-has-children">
-                                            <Link onClick={ClickHandler} to="/service">Услуги</Link>
+                                            <Link onClick={ClickHandler} to="/service">Services</Link>
 
                                         </li>
                                         <li className="menu-item-has-children">
-                                            <Link onClick={ClickHandler} to="/project">Наши преимущества</Link>
+                                            <Link onClick={ClickHandler} to="/project">Our advantages</Link>
                                         </li>
                                         <li className="menu-item-has-children">
+
                                             {/* <Link onClick={ClickHandler} to="/blog">Новости </Link> */}
                                             {/* <ul className="sub-menu">
                                                 <li><Link onClick={ClickHandler} to="/blog">Blog right sidebar</Link></li>
@@ -71,9 +72,14 @@ const Header = (props) => {
                                             </ul> */}
                                         </li>
 
-                                        <li><Link onClick={ClickHandler} to="/contact">Контакт</Link></li>
+
+                                        <li><Link onClick={ClickHandler} to="/contact">Contact</Link></li>
+
                                     </ul>
+
+
                                 </div>
+
                             </div>
 
                         </div>

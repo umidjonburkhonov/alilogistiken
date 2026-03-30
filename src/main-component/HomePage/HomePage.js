@@ -2,14 +2,12 @@ import React, { Fragment } from 'react';
 import HeaderTop from '../../components/HeaderTop/HeaderTop';
 import Navbar from '../../components/Navbar/Navbar'
 import HeroSlider from '../../components/HeroSlider/HeroSlider';
-
 import About from '../../components/about/about';
 import ServiceSection from '../../components/ServiceSection/ServiceSection';
 import VideoSection from '../../components/VideoSection/VideoSection';
 import VideoSection1 from '../../components/VideoSection/VideoSection1';
 import ProjectSection from '../../components/ProjectSection/ProjectSection';
 import CtaSection from '../../components/CtaSection/CtaSection';
-
 import BlogSection from '../../components/BlogSection/BlogSection';
 import Footer from '../../components/footer/Footer';
 import Scrollbar from '../../components/scrollbar/scrollbar';

@@ -38,14 +38,14 @@ const HeroSlider = () => {
                         <div className="container">
                             <div className="slide-content">
                                 <div className="slide-title">
-                                    <h2>ALI NAKLIYOT LOGISTIC LLC – ваш надёжный партнёр Ali Naqliyot</h2>
+                                    <h2>ALI NAKLIYOT LOGISTIC LLC –your reliable partner Ali Naqliyot</h2>
                                 </div>
                                 <div className="slide-text">
-                                    <p>Транспортно-экспедиторское обслуживание грузоперевозок всеми видами транспорта в странах СНГ и дальнего зарубежья</p>
+                                    <p>Transport and forwarding services for cargo transportation by all types of transport in the CIS countries and far abroad</p>
                                 </div>
                                 <div className="clearfix"></div>
                                 <div className="slide-btns">
-                                    <Link onClick={ClickHandler} to="/service" className="theme-btn-s2">Все услуги</Link>
+                                    <Link onClick={ClickHandler} to="/service" className="theme-btn-s2">All services</Link>
                                 </div>
                             </div>
                         </div>
@@ -65,10 +65,10 @@ const HeroSlider = () => {
                         <div className="container">
                             <div className="slide-content">
                                 <div className="slide-title">
-                                    <h2>ALI NAKLIYOT LOGISTIC LLC – ваш надёжный партнёр Ali Naqliyot</h2>
+                                    <h2>ALI NAKLIYOT LOGISTIC LLC – your reliable partner Ali Naqliyot</h2>
                                 </div>
                                 <div className="slide-text">
-                                    <p>Транспортно-экспедиторское обслуживание грузоперевозок всеми видами транспорта в странах СНГ и дальнего зарубежья</p>
+                                    <p>Transport and forwarding services for cargo transportation by all types of transport in the CIS countries and far abroad</p>
                                 </div>
                                 <div className="clearfix"></div>
                                 <div className="slide-btns">
@@ -92,14 +92,14 @@ const HeroSlider = () => {
                         <div className="container">
                             <div className="slide-content">
                                 <div className="slide-title">
-                                    <h2>ALI NAKLIYOT LOGISTIC LLC – ваш надёжный партнёр Ali Naqliyot</h2>
+                                    <h2>ALI NAKLIYOT LOGISTIC LLC – your reliable partner Ali Naqliyot</h2>
                                 </div>
                                 <div className="slide-text">
-                                    <p>Транспортно-экспедиторское обслуживание грузоперевозок всеми видами транспорта в странах СНГ и дальнего зарубежья</p>
+                                    <p>Transport and forwarding services for cargo transportation by all types of transport in the CIS countries and far abroad</p>
                                 </div>
                                 <div className="clearfix"></div>
                                 <div className="slide-btns">
-                                    <Link onClick={ClickHandler} to="/service" className="theme-btn-s2">Все услуги</Link>
+                                    <Link onClick={ClickHandler} to="/service" className="theme-btn-s2">All services</Link>
                                 </div>
                             </div>
                         </div>

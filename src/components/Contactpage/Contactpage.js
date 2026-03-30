@@ -14,8 +14,8 @@ const Contactpage = () => {
                         <div className="col-lg-8">
                             <div className="wpo-contact-form-area">
                                 <div className="wpo-contact-title">
-                                    <h2>Есть вопросы?</h2>
-                                    <p>Давно известно, что при просмотре страницы внимание читателя будет отвлекаться на ее содержание.</p>
+                                    <h2>Any questions?</h2>
+                                    <p>It has long been known that when viewing a page, the reader's attention will be distracted by its content.</p>
                                 </div>
                                 <ContactForm />
                             </div>
@@ -29,7 +29,7 @@ const Contactpage = () => {
                                         </div>
                                     </div>
                                     <div className="office-info-text">
-                                        <h2>Телефон:</h2>
+                                        <h2>Phone:</h2>
                                         <p>+992927050021</p>
                                     </div>
                                 </div>
@@ -52,8 +52,8 @@ const Contactpage = () => {
                                         </div>
                                     </div>
                                     <div className="office-info-text">
-                                        <h2>Локация:</h2>
-                                        <p>А.Нозиров 1, 735690 Б.Гафуров</p>
+                                        <h2>Location:</h2>
+                                        <p>A. Nozirov 1, 735690 B. Gafurov</p>
                                     </div>
                                 </div>
                             </div>

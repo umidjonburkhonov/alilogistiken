@@ -8,25 +8,25 @@ import './style.css';
 const menus = [
     {
         id: 1,
-        title: 'Главная',
+        title: 'Home',
         link: '/home',
 
     },
     {
         id: 88,
-        title: 'О нас',
+        title: 'About Us',
         link: '/about',
     },
     {
         id: 3,
-        title: 'Услуги',
+        title: 'Services',
         link: '/service',
     },
 
 
     {
         id: 88,
-        title: 'Контакт',
+        title: 'Contact',
         link: '/contact',
     }
 

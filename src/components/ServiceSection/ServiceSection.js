@@ -17,7 +17,7 @@ const ServiceSection = (props) => {
         <div className={"" + props.hclass}>
             <div className="container">
                 {SectionTitleShow && (
-                    <SectionTitle subtitle={'НАШИ УСЛУГИ'} title={'Лучшие решения здесь'} />
+                    <SectionTitle subtitle={'OUR SERVICES'} title={'The best solutions are here'} />
                 )}
                 <div className="wpo-service-wrap">
                     <div className="row align-items-center">
@@ -38,7 +38,7 @@ const ServiceSection = (props) => {
                     </div>
                     {ServiceBtn && (
                         <div className="service-btn">
-                            <Link onClick={ClickHandler} className="theme-btn-s2" to="/service">Все услуги</Link>
+                            <Link onClick={ClickHandler} className="theme-btn-s2" to="/service">All services</Link>
                         </div>
                     )}
                 </div>

@@ -25,8 +25,8 @@ const Services = [
         image: img1,
         simag: Simg1,
         subtitle: 'Transport',
-        title: 'Хранилище',
-        description: 'Мы предоставляем современные складские помещения для хранения ваших товаров. Наши склады оснащены передовыми системами безопасности и климат-контроля, что гарантирует сохранность вашего имущества в любых условиях. Мы предлагаем гибкие условия аренды и широкий спектр дополнительных услуг, таких как управление запасами, маркировка и комплектация заказов. Наши специалисты всегда готовы помочь вам с выбором оптимального решения для вашего бизнеса. ',
+        title: 'Storage',
+        description: 'We provide modern warehouse facilities for storing your goods. Our warehouses are equipped with advanced security and climate control systems, which guarantees the safety of your property in any conditions. We offer flexible rental terms and a wide range of additional services, such as inventory management, labeling and order picking. Our specialists are always ready to help you choose the best solution for your business.',
         slug: 'Air-Transport'
     },
     {
@@ -34,8 +34,8 @@ const Services = [
         image: img2,
         simag: Simg2,
         subtitle: 'Transport',
-        title: 'Логистика',
-        description: 'Наша компания предлагает комплексные логистические решения, которые позволяют оптимизировать цепочки поставок и обеспечить своевременную доставку грузов. Мы разрабатываем индивидуальные логистические стратегии, учитывая все особенности вашего бизнеса, чтобы вы могли сосредоточиться на развитии, а не на транспортных проблемах. Наши специалисты используют современные технологии для отслеживания и управления грузопотоками, обеспечивая высокий уровень сервиса и минимизацию затрат. ',
+        title: 'Logistics',
+        description: 'Our company offers comprehensive logistics solutions that optimize supply chains and ensure timely delivery of goods. We develop individual logistics strategies, taking into account all the features of your business, so that you can focus on development, not on transport problems. Our specialists use modern technologies to track and manage cargo flows, ensuring a high level of service and minimizing costs. ',
         slug: 'Ocean-Transport'
     },
     {
@@ -43,8 +43,8 @@ const Services = [
         image: img3,
         simag: Simg3,
         subtitle: 'Transport',
-        title: 'Груз',
-        description: 'Наша компания специализируется на перевозке грузов любых видов и размеров. Мы предлагаем транспортировку с учетом всех требований и особенностей вашего груза, будь то негабаритные, опасные или температурно-зависимые товары. Мы обеспечиваем надежную упаковку и страхование груза, а также оперативное оформление всех необходимых документов. Наши услуги позволяют вам быть уверенными в сохранности и своевременной доставке вашего груза в любую точку мира. ',
+        title: 'Cargo',
+        description: 'Our company specializes in the transportation of cargo of all types and sizes. We offer transportation taking into account all the requirements and features of your cargo, whether it is oversized, dangerous or temperature-sensitive goods. We provide reliable packaging and cargo insurance, as well as prompt execution of all necessary documents. Our services allow you to be confident in the safety and timely delivery of your cargo to any point in the world. ',
         slug: 'Road-Transport'
     },
     {
@@ -52,8 +52,8 @@ const Services = [
         image: img4,
         simag: Simg4,
         subtitle: 'Transport',
-        title: 'Автоперевозки',
-        description: 'Мы предоставляем услуги автоперевозок по всей территории страны и за её пределами. Наш автопарк состоит из современных транспортных средств, соответствующих всем требованиям безопасности и экологическим стандартам. Мы гарантируем своевременную доставку грузов, независимо от их объема и назначения. Наши водители имеют богатый опыт и высокую квалификацию, что позволяет нам осуществлять перевозки на высшем уровне. ',
+        title: 'Auto transportation',
+        description: 'We provide road transportation services throughout the country and beyond. Our fleet consists of modern vehicles that meet all safety and environmental standards. We guarantee timely delivery of cargo, regardless of its volume and purpose. Our drivers have extensive experience and high qualifications, which allows us to carry out transportation at the highest level. ',
         slug: 'Road-Transport2'
     },
     {
@@ -61,8 +61,8 @@ const Services = [
         image: img5,
         simag: Simg5,
         subtitle: 'Transport',
-        title: 'Упаковка',
-        description: 'Мы предлагаем профессиональные услуги по упаковке грузов, обеспечивая их сохранность на протяжении всего пути следования. Наша компания использует только высококачественные материалы и современные технологии упаковки, что позволяет защитить товары от любых повреждений. Мы учитываем все особенности вашего груза и подбираем оптимальный способ упаковки, будь то коробки, паллеты или специализированная тара. Доверив нам упаковку, вы можете быть уверены в целостности вашего груза. ',
+        title: 'Package',
+        description: 'We offer professional cargo packaging services, ensuring their safety throughout the entire route. Our company uses only high-quality materials and modern packaging technologies, which allows us to protect goods from any damage. We take into account all the features of your cargo and select the best packaging method, be it boxes, pallets or specialized containers. By entrusting us with packaging, you can be sure of the integrity of your cargo. ',
         slug: 'Ocean-Transport2'
     },
 
@@ -71,8 +71,8 @@ const Services = [
         image: img6,
         simag: Simg6,
         subtitle: 'Transport',
-        title: 'Складирование',
-        description: 'Наши складские услуги включают не только хранение, но и полный спектр логистических операций, таких как сортировка, комплектация и доставка товаров. Мы располагаем современными складами с различными условиями хранения, что позволяет нам работать с широким ассортиментом товаров. Мы предлагаем индивидуальные решения для каждого клиента, обеспечивая максимальную эффективность и минимальные сроки выполнения заказов. С нами ваше имущество всегда в надежных руках. ',
+        title: 'Warehousing',
+        description: 'Our warehouse services include not only storage, but also a full range of logistics operations, such as sorting, picking and delivery of goods. We have modern warehouses with various storage conditions, which allows us to work with a wide range of goods. We offer individual solutions for each client, ensuring maximum efficiency and minimum lead times. With us, your property is always in good hands. ',
         slug: 'Train-Transport3'
     },
 

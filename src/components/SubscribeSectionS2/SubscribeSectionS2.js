@@ -29,7 +29,7 @@ const SubscribeSectionS2 = () => {
                 <div className="wpo-subscribe-main">
                     <div className="row align-items-center">
                         <div className="col-lg-4">
-                            <SectionTitle subtitle={'ПОДПИШИТЕСЬ СЕЙЧАС'} title={'Подпишитесь на нашу рассылку, чтобы получать последние обновления и новости'} />
+                            <SectionTitle subtitle={'SUBSCRIBE NOW'} title={'Subscribe to our newsletter to receive the latest updates and news'} />
                         </div>
                         <div className="col-lg-8">
                             <div className="wpo-subscribe-wrap">
@@ -46,7 +46,7 @@ const SubscribeSectionS2 = () => {
                                     </div>
                                     <div className="form-field s-btn">
                                         <button className="theme-btn" type="submit">
-                                            ПОДПИШИТЕСЬ СЕЙЧАС
+                                            SUBSCRIBE NOW
                                         </button>
                                     </div>
                                     {submitted}

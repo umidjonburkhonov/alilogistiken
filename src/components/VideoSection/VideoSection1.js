@@ -10,14 +10,11 @@ const VideoSection1 = () => {
                         <div className="col-lg-6 col-md-8 col-12">
                             <div className="video-text-wrap-4">
                                 <div className="wpo-viedo-text-4">
-                                    <h2>ГАРАНТИЯ НА ВАШ ПРОДУКТ</h2>
-                                    <p>Мы гордимся качеством наших услуг и предоставляем гарантии на все наши транспортные и логистические решения.
-
-                                        Наша компания гарантирует сохранность и своевременную доставку вашего груза, а также полное соответствие всех услуг заявленным стандартам.
-
-                                        В случае возникновения непредвиденных ситуаций, мы оперативно решаем все вопросы и предоставляем компенсацию в соответствии с условиями договора.
-
-                                        Наша цель – ваше полное удовлетворение, и мы делаем все возможное, чтобы вы чувствовали уверенность и спокойствие, доверяя нам свои грузы.</p>
+                                    <h2>WARRANTY FOR YOUR PRODUCT</h2>
+                                    <p>We are proud of the quality of our services and provide guarantees for all our transport and logistics solutions.
+                                        Our company guarantees the safety and timely delivery of your cargo, as well as full compliance of all services with the stated standards.
+                                        In case of unforeseen situations, we promptly resolve all issues and provide compensation in accordance with the terms of the contract.
+                                        Our goal is your complete satisfaction, and we do everything possible to ensure that you feel confident and calm, trusting us with your cargo.</p>
                                 </div>
                             </div>
                         </div>

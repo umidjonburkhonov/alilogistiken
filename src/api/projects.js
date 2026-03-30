@@ -30,9 +30,9 @@ import pimg4 from '../images/project/img-1.jpg';
 const Projects = [
     {
         id: '01',
-        subtitle: 'Быстрая доставка',
-        title: 'Быстрая доставка',
-        docomunt: 'Наша компания предлагает услуги быстрой доставки для тех, кто ценит время и нуждается в оперативном решении транспортных задач.',
+        subtitle: 'Fast delivery',
+        title: 'Fast delivery',
+        docomunt: 'Our company offers fast delivery services for those who value time and need prompt solutions to transportation problems.',
         slug: 'Special-Transport-Solutions',
         pimg: pimg1,
         location: '7 Lake Street,London',
@@ -40,9 +40,9 @@ const Projects = [
     },
     {
         id: '02',
-        subtitle: 'Ценообразование',
-        title: 'Ценообразование',
-        docomunt: 'Стоимость наших услуг рассчитывается индивидуально, с учетом специфики вашего груза, маршрута и дополнительных требований.',
+        subtitle: 'Pricing',
+        title: 'Pricing',
+        docomunt: 'The cost of our services is calculated individually, taking into account the specifics of your cargo, route and additional requirements.',
         slug: 'Special-Transport-Solutions2',
         pimg: pimg2,
 
@@ -52,9 +52,9 @@ const Projects = [
 
     {
         id: '03',
-        subtitle: 'Безопасность',
-        title: 'Безопасность',
-        docomunt: 'Полный контроль и сохранность грузов на всех стадиях транспортировки. ',
+        subtitle: 'Safety',
+        title: 'Safety',
+        docomunt: 'Full control and safety of cargo at all stages of transportation. ',
         slug: 'Special-Transport-Solutions',
         pimg: pimg3,
         location: '7 Lake Street,London',
@@ -63,9 +63,9 @@ const Projects = [
 
     {
         id: '04',
-        subtitle: 'Безопасность',
-        title: 'Безопасность',
-        docomunt: 'Полный контроль и сохранность грузов на всех стадиях транспортировки. ',
+        subtitle: 'Safety',
+        title: 'Safety',
+        docomunt: 'Full control and safety of cargo at all stages of transportation. ',
         pimg: pimg4,
         location: '7 Lake Street,London',
         date: '15 Dec 2024',

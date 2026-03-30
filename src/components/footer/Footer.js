@@ -49,8 +49,8 @@ const Footer = (props) => {
                                             <i className="fi flaticon-location-1"></i>
                                         </div>
                                         <div className="details">
-                                            <h5>Локация:</h5>
-                                            <p>А.Нозиров 1, 735690 Б.Гафуров</p>
+                                            <h5>Location:</h5>
+                                            <p>A. Nozirov 1, 735690 B. Gafurov</p>
                                         </div>
                                     </div>
                                     <div className="grid">
@@ -67,7 +67,7 @@ const Footer = (props) => {
                                             <i className="fi flaticon-phone-call"></i>
                                         </div>
                                         <div className="details">
-                                            <h5>Телефон:</h5>
+                                            <h5>Telephone:</h5>
                                             <p>+992927050021</p>
                                         </div>
                                     </div>
@@ -85,7 +85,7 @@ const Footer = (props) => {
                                 <div className="logo widget-title">
                                     <img src={logo} alt='' />
                                 </div>
-                                <p>ALI NAKLIYOT LOGISTIC LLC - Транспортно-экспедиторское обслуживание грузоперевозок всеми видами транспорта в странах СНГ и дальнего зарубежья</p>
+                                <p>ALI NAKLIYOT LOGISTIC LLC - Transport and forwarding services for cargo transportation by all types of transport in the CIS countries and far abroad</p>
                                 <div className="social-icons">
                                     <ul>
                                         <li><Link onClick={ClickHandler} to="#"><i className="ti-facebook"></i></Link></li>
@@ -100,13 +100,13 @@ const Footer = (props) => {
                         <div className="col col-lg-2 col-md-6 col-12">
                             <div className="widget link-widget">
                                 <div className="widget-title">
-                                    <h3>Навигация</h3>
+                                    <h3>Navigation</h3>
                                 </div>
                                 <ul>
-                                    <li><Link onClick={ClickHandler} to="/about">О нас</Link></li>
-                                    <li><Link onClick={ClickHandler} to="/contact">Контакт</Link></li>
-                                    <li><Link onClick={ClickHandler} to="/service">Услуги</Link></li>
-                                    <li>  <Link onClick={ClickHandler} to="/project">Наши преимущества</Link></li>
+                                    <li><Link onClick={ClickHandler} to="/about">About Us</Link></li>
+                                    <li><Link onClick={ClickHandler} to="/contact">Contact</Link></li>
+                                    <li><Link onClick={ClickHandler} to="/service">Services</Link></li>
+                                    <li>  <Link onClick={ClickHandler} to="/project">Our advantages</Link></li>
 
                                 </ul>
                             </div>
@@ -114,7 +114,7 @@ const Footer = (props) => {
                         <div className="col col-lg-3 col-md-6 col-12">
                             <div className="widget link-widget service-link-widget">
                                 <div className="widget-title">
-                                    <h3>Все услуги</h3>
+                                    <h3>All services</h3>
                                 </div>
                                 <ul>
                                     {Services.slice(0, 4).map((fservic, index) => (
@@ -127,9 +127,9 @@ const Footer = (props) => {
                             <div className="col col-lg-3 col-md-6 col-12">
                                 <div className="widget newsletter-widget">
                                     <div className="widget-title">
-                                        <h3>Новости объявления</h3>
+                                        <h3>News announcements</h3>
                                     </div>
-                                    <p>Узнайте последние новости и важные объявления нашей организации. Подпишитесь на этот раздел, чтобы быть в курсе новых событий, продуктов и услуг.</p>
+                                    <p>Find out the latest news and important announcements from our organization. Subscribe to this section to stay informed about new events, products and services.</p>
                                     <form onSubmit={handleSubmit}>
                                         <div className="input-1">
                                             <input
@@ -155,7 +155,7 @@ const Footer = (props) => {
                                 <div className="col col-lg-3 col-md-6 col-12">
                                     <div className="widget instagram">
                                         <div className="widget-title">
-                                            <h3>Наша Галерея</h3>
+                                            <h3>Our Gallery</h3>
                                         </div>
                                         <ul className="d-flex">
                                             <li><img src={Img1}
@@ -194,8 +194,8 @@ const Footer = (props) => {
                 <div className="container">
                     <div className="row align-items-center">
                         <div className="col-lg-6 col-md-12  col-12">
-                            <p className="copyright">Авторские права &copy;<span>2025</span>
-                                <span className="copyright-icon">|</span> Все права защищены.
+                            <p className="copyright">Copyright &copy;<span>2025</span>
+                                <span className="copyright-icon">|</span> All rights reserved.
                             </p>
                         </div>
                         <div className="col-lg-6 col-md-12  col-12">

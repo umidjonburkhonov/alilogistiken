@@ -13,14 +13,17 @@ const CtaSection = (props) => {
                 <div className="row align-items-center">
                     <div className="col-lg-6 col-md-6 col-12">
                         <div className="wpo-cta-text">
-                            <span> ЗАКАЗ ЧЕРЕЗ СОЦСЕТИ</span>
-                            <p>Мы идем в ногу со временем и предлагаем вам удобный способ заказать наши услуги через социальные сети.
-                                Теперь вы можете легко и быстро оформить заказ на доставку, хранение или любую другую услугу, просто написав нам в мессенджерах популярных соцсетей. Наши менеджеры оперативно ответят на ваши запросы, помогут выбрать оптимальное решение и предоставят всю необходимую информацию. Благодаря этому вы можете решать все транспортные задачи, не выходя из дома или офиса. Подписывайтесь на наши страницы в соцсетях, чтобы быть в курсе всех новостей и акций! </p>
+                            <span> ORDER VIA SOCIAL NETWORKS</span>
+                            <p>We keep up with the times and offer you a convenient way to order our services through social networks.
+                                Now you can easily and quickly place an order for delivery, storage or any other service by simply writing to us in messengers
+                                of popular social networks. Our managers will promptly respond to your requests, help you choose the best solution and provide
+                                all the necessary information. Thanks to this, you can solve all transport problems without leaving your home or office.
+                                Subscribe to our pages on social networks to stay up to date with all the news and promotions! </p>
                         </div>
                     </div>
                     <div className="col-lg-4 col-md-6 col-12">
                         <div className="wpo-cta-btn">
-                            <Link onClick={ClickHandler} className="theme-btn-s2" to="/contact">ПРИСОЕДИНЯЙТЕСЬ К НАМ</Link>
+                            <Link onClick={ClickHandler} className="theme-btn-s2" to="/contact">JOIN US</Link>
                         </div>
                     </div>
                 </div>

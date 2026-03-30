@@ -10,12 +10,12 @@ const VideoSection = () => {
                         <div className="col-lg-6 col-md-8 col-12">
                             <div className="video-text-wrap">
                                 <div className="wpo-viedo-text">
-                                    <h2>Наша компания предлагает услуги быстрой доставки.</h2>
-                                    <p> Мы понимаем, насколько важно своевременно получать и отправлять грузы, поэтому разработали специальные предложения для экспресс-доставки. Независимо от расстояния и сложности маршрута, мы гарантируем минимальные сроки доставки без ущерба для безопасности и качества
+                                    <h2>Our company offers fast delivery services.</h2>
+                                    <p>We understand how important it is to receive and send cargo on time, so we have developed special offers for express delivery. Regardless of the distance and complexity of the route, we guarantee the shortest delivery times without compromising safety and quality
 
-                                        Наши логисты тщательно планируют каждый этап транспортировки, используя оптимальные маршруты и современные технологии отслеживания, чтобы ваш груз был доставлен точно в срок.
+                                        Our logisticians carefully plan each stage of transportation, using optimal routes and modern tracking technologies to ensure that your cargo is delivered on time.
 
-                                        Наши логисты тщательно планируют каждый этап транспортировки, используя оптимальные маршруты и современные технологии отслеживания, чтобы ваш груз был доставлен точно в срок.</p>
+                                        Our logisticians carefully plan each stage of transportation, using optimal routes and modern tracking technologies to ensure that your cargo is delivered on time.</p>
                                 </div>
                             </div>
                         </div>

@@ -14,7 +14,7 @@ const ServicePage = () => {
         <Fragment>
             <HeaderTop />
             <Navbar hclass={'wpo-site-header'} Logo={Logo} />
-            <PageTitle pageTitle={'Услуги'} pagesub={'Услуги'} />
+            <PageTitle pageTitle={'Services'} pagesub={'Services'} />
             <ServiceSection hclass={"wpo-service-area section-padding"} ServiceBtn={true} />
             <SubscribeSectionS2 />
             <Footer hclass={'wpo-site-footer-s3'} NewsletterShow={false} InstagramShow={true} FooterShape={false} />

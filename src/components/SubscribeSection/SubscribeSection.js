@@ -41,7 +41,7 @@ const SubscribeSection = () => {
                 <img src={Shape} alt="" />
             </div>
             <div className="container">
-                <SectionTitle subtitle={'ПОДПИШИТЕСЬ СЕЙЧАС'} title={'Подпишитесь на нашу рассылку, чтобы получать последние обновления и новости'} />
+                <SectionTitle subtitle={'SUBSCRIBE NOW'} title={'Subscribe to our newsletter to receive the latest updates and news'} />
 
                 <div className="wpo-subscribe-wrap">
                     <form onSubmit={handelSubmit}>
@@ -65,7 +65,7 @@ const SubscribeSection = () => {
                             {errors.email && <p className="error">{errors.email}</p>}
                         </div>
                         <div className="form-field s-btn">
-                            <button className="theme-btn-s2" type="submit">ПОДПИШИТЕСЬ СЕЙЧАС <i><img
+                            <button className="theme-btn-s2" type="submit">SUBSCRIBE NOW <i><img
                                 src={Shape1} alt="" /></i></button>
                         </div>
                     </form>

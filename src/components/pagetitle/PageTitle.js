@@ -10,7 +10,7 @@ const PageTitle = (props) => {
                         <div className="wpo-breadcumb-wrap">
                             <h2>{props.pageTitle}</h2>
                             <ol>
-                                <li><Link to="/home">Главная</Link></li>
+                                <li><Link to="/home">Home</Link></li>
                                 <li>{props.pagesub}</li>
                             </ol>
                         </div>

@@ -86,7 +86,7 @@ const ContactForm = () => {
                     className={`form-control ${formErrors.name ? 'is-invalid' : ''}`}
                     name="name"
                     id="name"
-                    placeholder="Ваше имя*"
+                    placeholder="your name*"
                     value={formValues.name}
                     onChange={handleChange}
                 />
@@ -98,7 +98,7 @@ const ContactForm = () => {
                     className={`form-control ${formErrors.email ? 'is-invalid' : ''}`}
                     name="email"
                     id="email"
-                    placeholder="Ваш адрес электронной почты*"
+                    placeholder="Your email address*"
                     value={formValues.email}
                     onChange={handleChange}
                 />
@@ -136,7 +136,7 @@ const ContactForm = () => {
                     className={`form-control ${formErrors.note ? 'is-invalid' : ''}`}
                     name="note"
                     id="note"
-                    placeholder="Сообщение..."
+                    placeholder="Message..."
                     value={formValues.note}
                     onChange={handleChange}
                 ></textarea>
@@ -144,7 +144,7 @@ const ContactForm = () => {
             </div>
             <div className="submit-area">
                 <button type="submit" className="theme-btn" disabled={isLoading}>
-                    {isLoading ? 'Отправка...' : 'Свяжитесь с нами'}
+                    {isLoading ? 'Sending...' : 'Contact us'}
                 </button>
             </div>
             <div className="clearfix error-handling-messages">

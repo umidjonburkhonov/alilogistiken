@@ -20,7 +20,7 @@ const HeaderTop = () => {
                                     <i className="fi flaticon-phone-call"></i>
                                 </div>
                                 <div className="info-text">
-                                    <span>Телефон:</span>
+                                    <span>Telephone:</span>
                                     <p>+992927050021</p>
                                 </div>
                             </div>
@@ -31,6 +31,17 @@ const HeaderTop = () => {
                                 <div className="info-text">
                                     <span>E-mail</span>
                                     <p>alinaqliyot@mail.ru</p>
+                                </div>
+                            </div>
+
+
+                            <div className="contact-info">
+                                <div className="info-text">
+                                    <span><a href="https://alinaqliyot.com/">RU</a></span>
+                                </div>
+                                <div className="info-text">
+                                    <span><a href="#/">EN</a></span>
+
                                 </div>
                             </div>
 

@@ -21,7 +21,7 @@ const AboutPage = () => {
         <Fragment>
             <HeaderTop />
             <Navbar hclass={'wpo-site-header'} Logo={Logo} />
-            <PageTitle pageTitle={'О нас'} pagesub={'О нас'} />
+            <PageTitle pageTitle={'About Us'} pagesub={'About Us'} />
             <About hclass={'wpo-about-section section-padding'} />
             <ServiceSection hclass={"wpo-service-area section-padding"} ServiceBtn={true} />
             <VideoSection />

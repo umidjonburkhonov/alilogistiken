@@ -35,8 +35,8 @@ const about = (props) => {
                         <div className="col-xl-6 col-lg-12 col-md-12 col-12">
                             <div className="wpo-about-content ">
                                 <div className="wpo-about-content-top">
-                                    <h2>О нас</h2>
-                                    <p>ALI NAKLIYOT LOGISTIC LLC -это транспортная компания, которая  оказывает качественные   услуги  перевозок уже более 5 лет. Мы предлагаем качественную доставку грузов по оптимальным ценам по странам СНГ   и Прибалтики. </p>
+                                    <h2>About Us</h2>
+                                    <p>ALI NAKLIYOT LOGISTIC LLC -is a transport company that has been providing quality transportation services for over 5 years. We offer quality cargo delivery at the best prices in the CIS and Baltic countries. </p>
                                 </div>
                                 <div className="wpo-about-content-progress">
                                     <div className="progress-inner">
@@ -51,17 +51,17 @@ const about = (props) => {
                                             <div className="progress-name"><span>Success</span></div>
                                         </div>
                                     </div>
-                                    <p>При этом география нашей работы стабильно расширяется и мы рады работать для  вас.</p>
+                                    <p>At the same time, the geography of our work is steadily expanding and we are happy to work for you.</p>
                                 </div>
                                 <div className="wpo-about-check-wrap">
                                     <div className="wpo-about-check-item">
-                                        <p>К каждому клиенту компании,предусмотрен индивидуальный подход с учетом оптимизации расходов и предложением лучшего способа доставки грузов. Услуга компании «от двери до двери» говорит сама за себя включая полный спектр услуг предоставляемых с нашей стороны. </p>
+                                        <p>Each client of the company is provided with an individual approach taking into account the optimization of costs and the offer of the best way to deliver goods. The company's service "from door to door" speaks for itself including the full range of services provided by us. </p>
                                     </div>
                                     <div className="wpo-about-check-item">
-                                        <p>Развитие организации происходит за счет прибыли, без банковских ипотек и займов. Мы выполняем свои обязательства добросовестно перед клиентами а также перед своими подрядчиками, благодаря которым налажено доверительное сотрудничество длинною не в один год.</p>
+                                        <p>The development of the organization occurs due to profit, without bank mortgages and loans. We fulfill our obligations in good faith to clients as well as to our contractors, thanks to whom a trusting cooperation has been established for more than one year.</p>
                                     </div>
                                 </div>
-                                <Link onClick={ClickHandler} to="/service" className="theme-btn-s2">Все услуги</Link>
+                                <Link onClick={ClickHandler} to="/service" className="theme-btn-s2">All services</Link>
                             </div>
                         </div>
                     </div>

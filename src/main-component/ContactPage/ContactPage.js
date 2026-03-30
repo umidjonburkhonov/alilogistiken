@@ -14,7 +14,7 @@ const ContactPage = () => {
         <Fragment>
             <HeaderTop />
             <Navbar hclass={'wpo-site-header'} Logo={Logo} />
-            <PageTitle pageTitle={'Контакт'} pagesub={'Контакт'} />
+            <PageTitle pageTitle={'Contact'} pagesub={'Contact'} />
             <Contactpage />
             <SubscribeSectionS2 />
             <Footer hclass={'wpo-site-footer-s3'} NewsletterShow={false} InstagramShow={true} FooterShape={false} />

@@ -1,5 +1,5 @@
 // images
-import blogImg1 from "../images/blog/img-1.jpg";
+import blogImg1 from "../images/blog/alitransport.jpg";
 import blogImg2 from "../images/blog/img-2.jpg";
 import blogImg3 from "../images/blog/img-3.jpg";
 import blogImg4 from "../images/blog/img-4.jpg";
@@ -21,17 +21,17 @@ import blogSingleImg3 from "../images/blog/img-13.jpg";
 const blogs = [
     {
         id: '1',
-        title: 'Обсуждены перспективы сотрудничества с китайскими предпринимателями',
+        title: 'Prospects for cooperation with Chinese entrepreneurs were discussed',
         title2: 'Express delivery is going to slow down in 2024.',
         tag: 'Surgery',
         slug: 'Why-Industry-Are-A-Juicy-Target-For-Cyberattack',
         screens: blogImg1,
-        description: '20 февраля 2025 года предприятие приняло китайских предпринимателей.В ходе встречи были обсуждены новые логические направления и его реализация.Стороны договорились о поездке в Китай для достижения соглашения и внесения там.',
+        description: 'On February 20, 2025, the enterprise received Chinese entrepreneurs. During the meeting, new logical directions and its implementation were discussed. The parties agreed to travel to China to reach an agreement and make a contribution there.',
         author: 'Anne William',
         create_at: 'Sep 03, 2024',
         blogSingleImg: blogSingleImg1,
         comment: '35',
-        day: '28',
+        day: 'February 20, 2025',
         month: 'MAR',
         blClass: 'format-standard-image',
         animation: '1200',
@@ -39,17 +39,17 @@ const blogs = [
     },
     {
         id: '2',
-        title: 'Express delivery is going to slow down in 2024',
+        title: 'Our company visited China on a business trip',
         title2: 'Will supply chains become supply circles?',
         tag: 'Orthopedic',
         slug: 'Why-Industry-Are-A-Juicy-Target-For',
         screens: blogImg2,
-        description: 'It was with the release sheets containing passages more software.',
+        description: 'Our company visited China on a business trip. Negotiations were held with our Chinese colleagues on new railway routes and tariffs. The parties came to an agreement.',
         author: 'Anne William',
         create_at: 'Sep 03, 2024',
         blogSingleImg: blogSingleImg2,
         comment: '35',
-        day: '28',
+        day: '20 March 2025',
         month: 'MAR',
         blClass: 'format-standard-image',
         animation: '1200',
@@ -57,17 +57,17 @@ const blogs = [
     },
     {
         id: '3',
-        title: 'Will supply chains become supply circles?',
+        title: 'Agreement reached on new railway routes and tariffs',
         title2: 'We ensures you the best quality services',
         tag: 'Surgery',
         slug: 'Why-Industry-Are-A-Juicy',
         screens: blogImg3,
-        description: 'It was with the release sheets containing passages more software.',
+        description: 'During the business trip to China, productive negotiations with our Chinese partners took place. Issues of optimizing railway routes and revising tariff policy were discussed. Both parties came to a mutually beneficial agreement.',
         author: 'Anne William',
         create_at: 'Sep 03, 2024',
         blogSingleImg: blogSingleImg3,
         comment: '35',
-        day: '28',
+        day: '12 Апреля 2025',
         month: 'MAR',
         blClass: 'format-standard-image',
         animation: '1200',

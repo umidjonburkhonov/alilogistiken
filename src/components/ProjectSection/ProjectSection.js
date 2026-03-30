@@ -58,7 +58,7 @@ const ProjectSection = (props) => {
         <section className={"" + props.hclass}>
             <div className="container">
                 {SectionTitleShow && (
-                    <SectionTitle subtitle={'Наши преимущества'} title={'Почему именно мы'} />
+                    <SectionTitle subtitle={'Our advantages'} title={'Why us?'} />
                 )}
                 <div className="row">
                     <Slider {...settings} >
@@ -85,7 +85,7 @@ const ProjectSection = (props) => {
                 </div>
                 {projectBtn && (
                     <div className="project-btn">
-                        <Link onClick={ClickHandler} className="theme-btn-s2" to="/project">Наши преимущества</Link>
+                        <Link onClick={ClickHandler} className="theme-btn-s2" to="/project">Our advantages</Link>
                     </div>
                 )}
             </div>
